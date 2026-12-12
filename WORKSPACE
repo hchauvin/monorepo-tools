@@ -16,7 +16,7 @@ versions.check("0.29.0")
 
 git_repository(
     name = "rules_python",
-    commit = "94677401bc56ed5d756f50b441a6a5c7f735a6d4",
+    commit = "9eb486ea4f0fdfd328a9a403790cb644a98dcc60",
     remote = "https://github.com/bazelbuild/rules_python.git",
 )
 
